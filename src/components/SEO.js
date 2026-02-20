@@ -14,7 +14,7 @@ const SEO = ({
   section,
   tags 
 }) => {
-  const siteName = "Royal Estates Nigeria";
+  const siteName = "BEN ROYALTY HOMES";
   const twitterHandle = "@RoyalEstatesNG";
   const currentUrl = typeof window !== 'undefined' ? url || window.location.href : url;
 

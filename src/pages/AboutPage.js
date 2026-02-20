@@ -32,7 +32,7 @@ const AboutPage = () => {
 
   return (
     <Layout 
-      title="Our Heritage | toks realty"
+      title="Our Heritage | Ben royalty homes"
       description="The standard-bearer for luxury real estate in Nigeria for over 15 years."
     >
       <div className="mx-auto max-w-[1440px] px-6 md:px-10">

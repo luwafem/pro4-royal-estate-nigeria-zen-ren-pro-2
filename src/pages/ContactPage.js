@@ -22,7 +22,7 @@ const ContactPage = () => {
 
   return (
     <Layout 
-      title="Contact Concierge | toks realty"
+      title="Contact Concierge | Ben royalty homes"
       description="Connect with our private wealth real estate advisors for exclusive property acquisitions in Nigeria."
     >
       <div className="mx-auto max-w-[1440px] px-6 md:px-10">

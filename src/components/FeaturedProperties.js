@@ -24,9 +24,8 @@ const FeaturedProperties = ({ properties }) => {
             
             <div className="lg:col-span-7">
               <div className="flex items-center gap-4 mb-8">
-                <div className="h-[2px] w-12 bg-emerald-500" />
                 <span className="text-[10px] font-black uppercase tracking-[0.5em] text-neutral-400">
-                  Vol. 01 — 2026 Edition
+                  Vol. 01 
                 </span>
               </div>
               <h2 className="text-5xl md:text-8xl font-light tracking-tight text-neutral-900 leading-[0.9]">

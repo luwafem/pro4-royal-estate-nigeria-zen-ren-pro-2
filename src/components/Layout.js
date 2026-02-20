@@ -6,7 +6,7 @@ import SEO from './SEO';
 
 const Layout = ({ 
   children, 
-  title = "toks realty", 
+  title = "Ben royalty homes", 
   description = "Curated luxury residences and commercial investments in Nigeria.", 
   image = "/og-image.jpg", 
   url = "https://ManteeRealty.com" 

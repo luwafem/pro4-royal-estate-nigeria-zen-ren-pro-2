@@ -57,8 +57,7 @@ const Newsletter = () => {
             {/* Privacy Disclaimer */}
             <div className="mt-12 flex justify-between items-center text-[9px] font-bold uppercase tracking-[0.3em] text-neutral-400">
               <p>Strictly Confidential</p>
-              <div className="h-[1px] w-12 bg-neutral-200" />
-              <p>No Third Party Sharing</p>
+              
             </div>
           </form>
 

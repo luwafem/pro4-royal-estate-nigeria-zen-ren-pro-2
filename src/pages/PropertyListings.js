@@ -81,7 +81,7 @@ const PropertyListings = ({ properties }) => {
 
   return (
     <Layout
-      title="The Portfolio |toks realty"
+      title="The Portfolio |Ben royalty homes"
       description="Browse our curated selection of Nigeria's most prestigious real estate."
     >
       <div className="mx-auto max-w-[1440px] px-6 md:px-10 pt-32 pb-24">
